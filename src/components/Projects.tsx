@@ -1,9 +1,7 @@
 import { ExternalLink } from 'lucide-react';
 import { Section, SectionHeading } from '@/components/Section';
+import { PROJECT_REPO_URLS } from '@/i18n/translations';
 import { useLanguage } from '@/i18n/LanguageContext';
-
-// Placeholder repository URLs — replace with real links when available.
-const GITHUB_PLACEHOLDER_URL = 'https://github.com/username/repository';
 
 export function Projects() {
   const { t } = useLanguage();
@@ -12,7 +10,7 @@ export function Projects() {
     <Section id="projects" className="border-t border-slate-800/60">
       <SectionHeading title={t.projects.heading} subtitle={t.projects.subtitle} />
       <div className="grid gap-6 sm:grid-cols-2">
-        {t.projects.list.map((project) => (
+        {t.projects.list.map((project, index) => (
           <article
             key={project.title}
             className="flex flex-col rounded-xl border border-slate-800 bg-slate-900/60 p-6 transition-colors hover:border-slate-600"
@@ -36,7 +34,7 @@ export function Projects() {
 
             <div className="mt-6">
               <a
-                href={GITHUB_PLACEHOLDER_URL}
+                href={PROJECT_REPO_URLS[index]}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
@@ -44,7 +42,6 @@ export function Projects() {
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 {t.projects.githubButton}
               </a>
-              <p className="mt-2 text-xs text-slate-500">{t.projects.githubPlaceholderNote}</p>
             </div>
           </article>
         ))}

@@ -28,19 +28,22 @@
 ## Decisions, constraints & rationale
 
 - Stack: Vite + React + TypeScript + Tailwind CSS; icons via lucide-react; `@/` path alias for imports (see `.bolt/prompt`).
-- Content/translations centralized in one translations file; components never hardcode text. All UI content fully covered in EN/RU/KZ with natural translations; proper names and tech names preserved.
+- Content/translations centralized in one translations file; all UI content fully covered in EN/RU/KZ with natural translations; proper names and tech names preserved.
 - Sections: Hero, About, Education, Experience, Skills, Projects, Future Goals, Contact, Footer + privacy statement.
 - Education: KBTU Bachelor's in Information Systems (2nd year) + Gymnasium No. 1 named after Kaltay Mukhamedzhanov, Kyzylorda.
 - Experience: TANSU LLP summer internship, 1 month, assisted (not owned) corporate site work with SharePoint/SPFx.
-- Skills, two groups: Programming/Web (JavaScript, TypeScript, React, PHP, SQL); Mathematical/Analytical (Mathematical Analysis, Statistics and Probability, Linear Algebra). Old list (Python, C++, PostgreSQL, JSON) replaced.
-- Projects: Smart Campus Room Availability Checker and My Finance Tracker; descriptions/tech unchanged; individual repo links remain placeholders.
-- Contact: real GitHub profile (https://github.com/YeldosR) used for GitHub link; clickable mailto email (el_rustembek@kbtu.kz). Phone number deliberately omitted.
-- Privacy statement updated: site publishes only public GitHub + university email; still no forms/registration/data collection.
-- Repo includes README.md and AGENTS.md; README notes only the two project repo links remain placeholder.
-- Verified: type check, lint (one harmless language-setup-pattern warning), production build pass; no stale first-year/Programming-major references remain.
+- Skills, two groups: Programming/Web (JavaScript, TypeScript, React, PHP, SQL); Mathematical/Analytical (Mathematical Analysis, Statistics and Probability, Linear Algebra).
+- Projects — real repo links now live, opened with `target="_blank"` + `rel="noopener noreferrer"`:
+  - Smart Campus Room Availability Checker: https://github.com/YeldosR/Software-Engineering-
+  - My Finance Tracker: https://github.com/YeldosR/Software-Engineering-sis-
+- Repo URLs stored as shared constants in translations file; all placeholder labels ("temporary link", "Placeholders" section) removed from code and all three languages.
+- Contact: GitHub profile (https://github.com/YeldosR), mailto email (el_rustembek@kbtu.kz). Phone number deliberately omitted.
+- `.gitignore` extended with `.env.local` / `.env.*.local`; existing rules (node_modules, dist, dist-ssr, logs, editor files) kept.
+- README and AGENTS.md reflect current data (2nd year, Information Systems, real links); honesty, trilingual, design/accessibility, and verification rules preserved.
+- Verified this turn: `npm run typecheck` passed; `npm run lint` — 0 errors, 1 pre-existing harmless language-context warning; `npm run build` passed.
 
 ## Open questions & assumptions
 
-- Individual project repo URLs pending; placeholders must be replaced when provided.
-- Photo: currently initials placeholder; may be replaced by real photo later.
+- Photo: currently initials placeholder; may be replaced by a real photo later.
 - Language persistence and mobile menu behavior assumed working; untested against real users.
+- Language-context lint warning persists; deemed harmless.

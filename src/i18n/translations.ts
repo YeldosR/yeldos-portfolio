@@ -9,6 +9,11 @@ export const LANGUAGES: { code: Language; label: string }[] = [
 export const GITHUB_PROFILE_URL = 'https://github.com/YeldosR';
 export const CONTACT_EMAIL = 'el_rustembek@kbtu.kz';
 
+export const PROJECT_REPO_URLS = [
+  'https://github.com/YeldosR/Software-Engineering-',
+  'https://github.com/YeldosR/Software-Engineering-sis-',
+];
+
 export interface Translation {
   nav: {
     home: string;
@@ -64,7 +69,6 @@ export interface Translation {
     subtitle: string;
     techLabel: string;
     githubButton: string;
-    githubPlaceholderNote: string;
     list: {
       title: string;
       description: string;
@@ -165,7 +169,6 @@ export const translations: Record<Language, Translation> = {
       subtitle: 'Educational projects I have built while learning.',
       techLabel: 'Technologies',
       githubButton: 'View on GitHub',
-      githubPlaceholderNote: 'Temporary placeholder link — repository URL will be added later.',
       list: [
         {
           title: 'Smart Campus Room Availability Checker',
@@ -281,7 +284,6 @@ export const translations: Record<Language, Translation> = {
       subtitle: 'Учебные проекты, которые я создал в процессе обучения.',
       techLabel: 'Технологии',
       githubButton: 'Смотреть на GitHub',
-      githubPlaceholderNote: 'Временная ссылка-заполнитель — адрес репозитория будет добавлен позже.',
       list: [
         {
           title: 'Smart Campus — проверка занятости аудиторий',
@@ -397,7 +399,6 @@ export const translations: Record<Language, Translation> = {
       subtitle: 'Оқу барысында жасаған оқу жобаларым.',
       techLabel: 'Технологиялар',
       githubButton: 'GitHub-та көру',
-      githubPlaceholderNote: 'Уақытша сілтеме — репозиторий сілтемесі кейін қосылады.',
       list: [
         {
           title: 'Smart Campus — аудитория бос уақытын тексеру',

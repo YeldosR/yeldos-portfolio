@@ -4,7 +4,7 @@ Instructions for AI coding assistants working on this project.
 
 ## Project Overview
 
-Single-page multilingual portfolio website for Rustembek Yeldos, a first-year programming student at KBTU (Kazakhstan). Built with React, TypeScript, Vite, and Tailwind CSS.
+Single-page multilingual portfolio website for Rustembek Yeldos, a second-year Information Systems student at KBTU (Kazakh-British Technical University). Built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Rules
 
@@ -12,8 +12,11 @@ Single-page multilingual portfolio website for Rustembek Yeldos, a first-year pr
 
 - Never invent professional experience, awards, certificates, achievements, deployed URLs, or repository links.
 - The only real experience entry is: TANSU LLP, Summer Intern, 1 month, assisting with corporate website development using Microsoft SharePoint and SPFx. Do not upgrade this to independent development.
-- Only these skills may be listed: Basic Python, SQL, C++, PostgreSQL, JSON. Do not add skills (including SharePoint/SPFx as standalone skills — they belong in the experience card only).
-- GitHub URLs for the two projects and the personal profile are placeholders. Keep them clearly marked as temporary in the UI and in `README.md`.
+- Only these skills may be listed: Programming/Web — JavaScript, TypeScript, React, PHP, SQL; Mathematical/Analytical — Mathematical Analysis, Statistics and Probability, Linear Algebra. Do not add skills (including SharePoint/SPFx as standalone skills — they belong in the experience card only).
+- Real GitHub links (verified by the site owner — do not change or invent others):
+  - Personal profile: https://github.com/YeldosR
+  - Smart Campus Room Availability Checker: https://github.com/YeldosR/Software-Engineering-
+  - My Finance Tracker: https://github.com/YeldosR/Software-Engineering-sis-
 - Never display: home address, phone number, passwords, private documents, or any sensitive personal information. Do not add registration, login, or data-collection forms.
 
 ### Multilingual content

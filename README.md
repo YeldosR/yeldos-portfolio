@@ -4,7 +4,7 @@ A modern, responsive, multilingual single-page portfolio website built with Reac
 
 ## About
 
-This is the personal portfolio of **Rustembek Yeldos**, a first-year programming student at KBTU (Kazakhstan). The site presents his education, internship experience, skills, learning projects, and future goals.
+This is the personal portfolio of **Rustembek Yeldos**, a second-year Information Systems student at KBTU (Kazakh-British Technical University). The site presents his education, internship experience, skills, learning projects, and future goals.
 
 The site supports three languages — **English** (default), **Russian**, and **Kazakh** — with a visible language switcher in the navigation bar. All content lives in a single centralized translations file; no page markup is duplicated per language.
 
@@ -46,15 +46,19 @@ npm run lint       # eslint
 npm run typecheck  # TypeScript check
 ```
 
-## Placeholders (to replace later)
+## Projects
 
-The following links are intentional placeholders and must be replaced with real URLs:
+Both learning projects link to their real GitHub repositories:
 
-- Project 1 (Smart Campus Room Availability Checker) GitHub repository URL — in `src/components/Projects.tsx`
-- Project 2 (My Finance Tracker) GitHub repository URL — in `src/components/Projects.tsx`
-- Personal GitHub profile URL — in `src/components/Contact.tsx`
+- [Smart Campus Room Availability Checker](https://github.com/YeldosR/Software-Engineering-)
+- [My Finance Tracker](https://github.com/YeldosR/Software-Engineering-sis-)
 
-No real repository URLs are claimed anywhere on the site; each GitHub link is marked as a temporary placeholder in the UI.
+## Contact
+
+- GitHub profile: https://github.com/YeldosR
+- Email: el_rustembek@kbtu.kz (university email)
+
+No phone number or home address is published anywhere on the site.
 
 ## Privacy
 
